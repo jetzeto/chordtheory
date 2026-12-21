@@ -1,0 +1,17 @@
+services:
+  keytrail:
+    build: .
+    image: manor/keytrail:local
+    container_name: keytrail
+    restart: unless-stopped
+    read_only: true
+    tmpfs:
+      - /var/cache/nginx
+      - /var/run
+      - /tmp
+    networks:
+      - proxy
+networks:
+  proxy:
+    external: true
+    name: nginx_default

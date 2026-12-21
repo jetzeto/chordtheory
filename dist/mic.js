@@ -1,4 +1,4 @@
-const directApp='https://keytrail-piano-7284.quartzfacet32.chatgpt.site/'
+const directApp=new URL('.',window.location.href).href
 async function requestMic(id=''){
 const api=navigator.mediaDevices
 if(!window.isSecureContext||!api?.getUserMedia)throw new DOMException('Mic unavailable in viewer','NotSupportedError')

@@ -1,0 +1,8 @@
+node_modules/
+__pycache__/
+*.npz
+bench.json
+equal.json
+verify.json
+second.json
+weights.json

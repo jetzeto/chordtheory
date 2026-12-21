@@ -1,0 +1,74 @@
+#musicLab{width:min(840px,96vw);max-height:94dvh;background:#15181d;border:1px solid #3c414a;color:#f7f9fa;border-radius:20px;padding:22px;--green:#a7efb2}
+#musicLab::backdrop{background:#06070ace;backdrop-filter:blur(5px)}
+body:has(#musicLab[open]){overflow:hidden}
+#musicLab input,#trim input{min-width:0;background:#21252a;border:1px solid #353a40;padding:10px;border-radius:9px;font-size:16px}
+#lessonTitle{font-weight:700;flex:1}#musicLab .labHead{gap:6px}#musicLab .homeKey{margin:15px 0}#musicLab .homeKey select{padding:8px 28px 8px 10px}
+#sequence,.lessonBar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:12px 0}
+#sequence{flex-wrap:nowrap;overflow:auto;padding:3px 0 7px}
+#sequence button{display:grid;gap:1px;min-width:73px}
+#sequence .current{background:#274538;border:1px solid #88d5a5;color:#b1f2c9}
+#sequence .sounding{background:#70405b}
+.idea{padding:16px;background:#1d2229;border:1px solid #313842;border-radius:15px}
+#musicLab h2{margin:5px 0}#musicLab p{color:#c9d3dc}#musicLab small{font-size:13px}
+#musicLab button,.lessonBar button,.shelf button{padding:10px 13px;font-size:14px}
+#musicLab button[hidden],#trim[hidden]{display:none}
+#labKeys{overflow:auto;margin-top:14px}
+#labKeys>div{height:134px;position:relative}
+#labKeys button{position:absolute;bottom:0;top:0;display:flex;align-items:end;padding:0 0 8px;font-size:12px;color:#363d44;background:#f8f9ff;border-radius:4px;border:1px solid #171a1e}
+#labKeys button.ebony{height:60%;background:#0d1015;z-index:2}
+#labKeys button.lit{background:#8aebbd}#labKeys button:active{background:#fe8b98}
+#musicLab #response{color:#adeaca}
+#trim video{width:100%;max-height:33vh;background:#090b0e;border-radius:12px;margin-top:15px}
+#trim input{width:90px}#trim label{display:grid;gap:3px;font-size:14px}
+.shelf{margin:19px 0}.shelf .row{justify-content:space-between;overflow-wrap:anywhere}
+@media(max-width:650px){#musicLab,.shelf{padding:12px}#musicLab .idea{padding:11px}#musicLab .homeKey label{display:grid;font-size:13px}#musicLab button,.lessonBar button,.shelf button{padding:9px;font-size:13px}#labKeys>div{height:109px}#musicLab .lessonBar{gap:5px}#musicLab p{font-size:15px}}
+#musicLab .idea .tag{text-transform:none}
+#musicLab.guide{max-width:610px}
+.guideLine{display:flex;gap:3px;margin:14px 0}
+.guideLine span{background:#303743;color:#bcc6ce;flex:1;text-align:center;border-radius:6px;font-size:clamp(11px,3vw,15px);padding:7px 0}
+.guideLine .got{background:#203e34;color:#a7efb2}
+.guideLine .now,#musicLab.guide [aria-pressed=true]{background:#a7efb2;color:#102c22}
+.guideCue{font-size:20px;font-weight:700;margin-top:15px}
+#musicLab.guide #labKeys button.lit{font-size:19px;font-weight:800;color:#11271d;background:#8aebbd}
+#musicLab.guide #labKeys button{justify-content:center}
+#musicLab.guide #response{margin:12px 0 0;min-height:40px}
+#musicLab.guide [data-part]{flex:1;padding:9px 2px;white-space:nowrap;font-size:clamp(11px,3vw,14px)}
+.handTips{padding:12px;color:#bdf3d5;background:#233931;border-radius:10px}#musicLab .handTips p{margin:6px 0}
+.hero .songLink{margin-left:6px;background:transparent;color:#173829;border:1px solid #356150}
+#musicLab.songBook .idea{margin:12px 0}
+#musicLab.songBook h3{margin:18px 0 8px;font-size:16px}
+#musicLab.songBook details{margin-top:18px;border-top:1px solid #353945;padding:15px 0}
+#musicLab.songBook summary{cursor:pointer;color:#bac7d6}
+#musicLab .songRow,.shelf .songRow{display:flex;align-items:center;justify-content:space-between;gap:8px;width:100%;margin:6px 0;text-align:left;flex-wrap:wrap}
+.songRow span{color:#a7efb2;font-size:13px}
+.shelf .mainSong{padding:17px;background:#20382f;border:1px solid #416452;font-size:18px}
+.songNow button{margin:4px 6px 0 0}
+.songBook progress{width:100%;height:7px;accent-color:#9debc3}
+.songHand{font-size:14px;margin-top:10px}
+.songHand.left{color:#b5ccff}.songHand.right{color:#b2f7cd}
+.keyScroll{overflow:auto;margin:6px 0}.keybed{height:88px;position:relative}
+#musicLab .keybed button{position:absolute;top:0;height:100%;border-radius:4px;background:#f7f7f9;color:#282a32;border:1px solid #101419;padding:0 0 5px;display:flex;align-items:end;justify-content:center;font-size:12px}
+#musicLab .keybed .blackKey{height:60%;background:#0c1016;z-index:1}
+#musicLab .keybed .target{background:#8aebbd;font-weight:800}
+#musicLab .left .keybed .target{background:#acccff}
+#musicLab .keybed .hit{background:#ffd889}
+@media(max-width:650px){.hero .songLink{margin:5px 0 20px}.hero:has(.songLink) button:first-of-type{margin-bottom:4px;margin-right:5px}#musicLab.songBook .guideCue{font-size:17px;margin-top:6px}}
+#pulse[hidden],#nameTest[hidden],#modeBar[hidden],#taskIntro[hidden],#pitchOnly[hidden],#harmony[hidden]{display:none}
+#harmony:not(:empty){background:#253732;padding:10px 14px;border-radius:12px;color:#a9f5cf}
+#musicLab #harmony p,#musicLab #pulse p{margin:5px 0;font-size:14px;line-height:1.42}
+.beatStrip{display:flex;gap:3px;margin:10px 0}
+.beatStrip span{position:relative;flex:1;text-align:center;background:#303746;border-radius:6px;height:52px;padding-top:4px;font-size:13px}
+.beatStrip span:nth-child(4n+1){border-left:2px solid #b9cce0}
+.beatStrip span.on{background:#8a5749;color:#fff;outline:2px solid #ffb390}
+.beatStrip i{position:absolute;width:6px;height:6px;border-radius:50%;bottom:7px;background:#accbff}
+.beatStrip i.right{bottom:17px;background:#94efb3}
+#pulseCue{font-weight:700;line-height:1.4;color:#c4efda}
+#musicLab #pad{width:100%;touch-action:none;padding:24px;font-size:20px;user-select:none;margin-bottom:10px}
+#musicLab #pad:active{background:#ffd2cf}
+#musicLab #pulse select{padding:6px 24px 6px 8px}
+#pulse label{font-size:14px}
+#pulse #landings{vertical-align:middle}
+#pulse .loopChoice{display:flex;align-items:center;gap:8px;margin:10px 0;color:#adeccd;font-weight:650}
+#repeatMidi{accent-color:#8fe3bb;width:18px;height:18px}
+#loopReport:not([hidden]){background:#253a37;border-left:3px solid #90e9c1;border-radius:8px;padding:9px 12px;margin:8px 0;color:#ddf9eb;line-height:1.45;font-size:15px}
+#pulse #cancelTime{background:#7b3440;color:white;min-width:110px}
